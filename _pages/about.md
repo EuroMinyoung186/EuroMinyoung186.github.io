@@ -33,7 +33,7 @@ research areas that could contribute to the development of more general AI syste
 - 🌱 Currently, I'm diving deeper into **World Model** and **Vision-Language-Action**.
 
 # 🔥 News
-- *2026.08*: &nbsp;🎉🎉 One paper has been accepted by EACL 2027 Findings.
+- *2026.11*: &nbsp;🎉🎉 One paper has been accepted by EACL 2027 Findings.
 - *2026.08*: &nbsp;🎉🎉 One paper has been accepted by EMNLP 2026.
 - *2026.02*: &nbsp;🎉🎉 One paper has been accepted by CVPR 2026 Findings.
 - *2025.05*: &nbsp;🎉🎉 One paper has been accepted by Interspeech 2025.
