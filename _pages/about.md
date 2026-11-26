@@ -33,6 +33,7 @@ research areas that could contribute to the development of more general AI syste
 - 🌱 Currently, I'm diving deeper into **World Model** and **Vision-Language-Action**.
 
 # 🔥 News
+- *2026.08*: &nbsp;🎉🎉 One paper has been accepted by EMNLP 2026.
 - *2026.02*: &nbsp;🎉🎉 One paper has been accepted by CVPR 2026 Findings.
 - *2025.05*: &nbsp;🎉🎉 One paper has been accepted by Interspeech 2025.
 - *2025.05*: &nbsp;🎉🎉 One paper has been accepted by ACL 2025.
@@ -49,6 +50,9 @@ research areas that could contribute to the development of more general AI syste
 - [2024.07.01 ~ 2024.08.06] **Corporate Sponsorship Award, 2024 SW-Centered University Digital Competition (AI Category)**
 
 # 📝 Publications 
+``EMNLP 2026`` [Advancing DialNav through Automatic Embodied Dialog Augmentation](https://arxiv.org/abs/2606.19948)<br>
+Leekyeung Han  Sangwon Jung  Hyunji Min  Jinseong Jeong  ***Minyoung Kim***  Paul Hongsuck Seo
+
 ``CVPR 2026 Findings`` [Robust Image Self-Recovery against Tampering using Watermark Generation with Pixel Shuffling
 ](https://arxiv.org/abs/2511.22936)<br>
  ***Minyoung Kim***  Paul Hongsuck Seo
